@@ -1,0 +1,40 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(gh repo:*)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "WebFetch(domain:api.github.com)",
+      "Bash(gh api:*)",
+      "WebFetch(domain:github.com)",
+      "Bash(./gradlew assembleDebug:*)",
+      "WebSearch",
+      "Bash(./gradlew clean:*)",
+      "Bash(./gradlew kspDebugKotlin:*)",
+      "Bash(./gradlew test:*)",
+      "Read(//Users/bernie/Desktop/**)",
+      "Bash(ls:*)",
+      "Bash(adb shell:*)",
+      "Bash(keytool:*)",
+      "Bash(./gradlew bundleRelease)",
+      "Bash(sips:*)",
+      "Bash(~/Library/Android/sdk/platform-tools/adb devices:*)",
+      "Bash(./gradlew installDebug)",
+      "Bash(ADB=~/Library/Android/sdk/platform-tools/adb)",
+      "Bash($ADB shell:*)",
+      "Bash(rm 02-list-detail.png 04-create-list.png)",
+      "Bash(mv 02-menu.png 02-user-menu.png)",
+      "Bash(mv 03-ellipsis-menu.png 03-options-menu.png)",
+      "Bash(./gradlew tasks:*)",
+      "Bash(./gradlew publishBundle)",
+      "Bash(grep \"\\\\.kt$\")",
+      "Bash(./gradlew publishReleaseBundle --track internal)",
+      "Bash(./gradlew publishReleaseBundle --track alpha)",
+      "Bash(./gradlew promoteArtifact --track internal --promote-track alpha)",
+      "Bash(./gradlew help:*)",
+      "Bash(./gradlew promoteArtifact --from-track internal --promote-track alpha --release-status completed)",
+      "Bash(git init:*)",
+      "Bash(git add:*)",
+      "Bash(./gradlew assembleRelease)"
+    ]
+  }
+}

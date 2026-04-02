@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "111255431054",
+    "project_id": "fluxlist-bcce7",
+    "storage_bucket": "fluxlist-bcce7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:111255431054:android:e17bd375be76192eaa26df",
+        "android_client_info": {
+          "package_name": "com.garsontech.fluxlist"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDhOQtZc_H3xXdlIb0q0Lyeo3EaQn4wFSo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
